@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Responsive Image Gallery</h1>
+
+    <!-- Filter Buttons -->
+    <div class="buttons">
+        <button onclick="filterSelection('all')">All</button>
+        <button onclick="filterSelection('nature')">Nature</button>
+        <button onclick="filterSelection('cars')">Cars</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+
+        <div class="image nature">
+            <img src="https://images.pexels.com/photos/34269389/pexels-photo-34269389.jpeg" onclick="openLightbox(0)">
+        </div>
+
+        <div class="image cars">
+            <img src="https://images.pexels.com/photos/4056598/pexels-photo-4056598.jpeg" onclick="openLightbox(1)">
+        </div>
+
+        <div class="image nature">
+            <img src="https://images.pexels.com/photos/21517390/pexels-photo-21517390.jpeg" onclick="openLightbox(2)">
+        </div>
+
+        <div class="image cars">
+            <img src="https://images.pexels.com/photos/34759938/pexels-photo-34759938.jpeg" onclick="openLightbox(3)">
+        </div>
+
+        <div class="image nature">
+            <img src="https://images.pexels.com/photos/9641598/pexels-photo-9641598.jpeg" onclick="openLightbox(4)">
+        </div>
+
+        <div class="image cars">
+            <img src="https://images.pexels.com/photos/30426673/pexels-photo-30426673.jpeg" onclick="openLightbox(5)">
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox">
+        <span class="close" onclick="closeLightbox()">×</span>
+
+        <button class="prev" onclick="changeSlide(-1)">❮</button>
+
+        <img id="lightbox-img">
+
+        <button class="next" onclick="changeSlide(1)">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
